@@ -1,0 +1,80 @@
+{
+  "tanks": [
+    {
+      "id": "A1",
+      "variety": "赤霞珠",
+      "vintage": 2024,
+      "region": "宁夏",
+      "abv": 13.8,
+      "ta": 6.2,
+      "rs": 2.0,
+      "volume": 3000.0
+    },
+    {
+      "id": "A2",
+      "variety": "赤霞珠",
+      "vintage": 2024,
+      "region": "宁夏",
+      "abv": 13.4,
+      "ta": 6.6,
+      "rs": 2.4,
+      "volume": 2000.0
+    },
+    {
+      "id": "B1",
+      "variety": "美乐",
+      "vintage": 2024,
+      "region": "宁夏",
+      "abv": 12.6,
+      "ta": 6.9,
+      "rs": 3.2,
+      "volume": 3000.0
+    },
+    {
+      "id": "R1",
+      "variety": "赤霞珠",
+      "vintage": 2022,
+      "region": "宁夏",
+      "abv": 13.5,
+      "ta": 6.5,
+      "rs": 2.5,
+      "volume": 2000.0,
+      "reserve": true
+    }
+  ],
+  "styles": [
+    {
+      "id": "W1",
+      "name": "紧区间干红",
+      "targetVolumeLitres": 7000.0,
+      "abvRange": {
+        "lo": 12.8,
+        "hi": 13.3
+      },
+      "taRange": {
+        "lo": 6.4,
+        "hi": 6.8
+      },
+      "rsRange": {
+        "lo": 2.0,
+        "hi": 4.0
+      },
+      "allowedVarieties": [
+        "赤霞珠",
+        "美乐"
+      ],
+      "primaryVariety": "赤霞珠",
+      "preferredVintage": 2024
+    }
+  ],
+  "thresholds": {
+    "singleVariety": 0.85,
+    "dualVarietyCombined": 0.85,
+    "vintage": 0.85,
+    "region": 0.85
+  },
+  "reservePolicy": {
+    "globalCapLitres": 500.0,
+    "perWineFraction": 0.1
+  }
+}
